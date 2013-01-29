@@ -1,4 +1,4 @@
-Banshun **is not available at maven central** repository, so you will need to upload it to your repository first!
+Banshun **is not available at maven central** repository, so you will need to upload it to your repository first (or install to local repo)!
 
 Maven
 ```xml
