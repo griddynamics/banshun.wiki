@@ -30,7 +30,7 @@ http://www.griddynamics.com/schema/banshun http://www.griddynamics.com/schema/ba
     ...
 
     <bean id="module1Service" class="..." />
-    <nested:export ref="module1Service" interface="..."/>
+    <banshun:export ref="module1Service" interface="..."/>
 </config>
 ```
 
@@ -43,7 +43,7 @@ http://www.griddynamics.com/schema/banshun http://www.griddynamics.com/schema/ba
     >
 
     ...
-    <nested:import id="module1Service" interface="..."/>
+    <banshun:import id="module1Service" interface="..."/>
 
     <bean id="module2Service" class="...">
         <property name="innerServie" ref="module1Service"/>
