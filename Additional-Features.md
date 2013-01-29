@@ -11,7 +11,7 @@ Here is a list of some special features of banshun.
 ```
 Will load all contexts from classpath which end with "-context.xml"
 
-# Skip some exports/imports
+# Run only specified services
 ```xml
 <config ...>
     <bean id="root" class="com.griddynamics.banshun.StrictContextParentBean">        
@@ -21,6 +21,7 @@ Will load all contexts from classpath which end with "-context.xml"
     </bean>
 </config>
 ```
+Instantiates only those contexts which exports these particular beans and those which they are dependent from.
 
 # Fault tolerance mode (skip failed)
 ```xml
