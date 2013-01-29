@@ -6,3 +6,4 @@ Information
 Usage
 * [[DeclaringBanshunDependency]]
 * [[TypicalUsage]]
+* [[Additional Features]]
