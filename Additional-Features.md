@@ -9,7 +9,7 @@ Here is a list of some special features of banshun.
     </bean>
 </config>
 ```
-Will load all contexts from classpath which ends with "-context.xml"
+Will load all contexts from classpath which end with "-context.xml"
 
 # Skip some exports/imports
 ```xml
