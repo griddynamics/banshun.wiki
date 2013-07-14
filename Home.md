@@ -1,16 +1,15 @@
 * [Motivation](https://github.com/griddynamics/banshun/wiki#whats-banshun) 
  * Banshun [vs Spring's \<import\>](https://github.com/griddynamics/banshun/wiki#isnt-springs-import-enough)
- * Banshun vs EJB, OSGi
+ * Banshun [vs EJB, OSGi](https://github.com/griddynamics/banshun/wiki#arent-ejb-osgi-enough)
  * [slides deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) 
 * User guide
- * Hello World
- * [[Maven]]
- * Spring MVC
- * Root Bean Configuration
- * References Checks
- * Fail Tolerance Mode
+ * [[Hello World]]
+ * [Maven](https://github.com/griddynamics/banshun/wiki#maven)
+ * [[Spring Web MVC support]] 
+ * [[Root Bean Configuration]]
+ * [[References Checks]]
+ * [[Failure Tolerance Mode]]
 * Design
-
 
 ###  What's Banshun?
 Banshun is a framework based on [Spring](http://www.springsource.org/spring-framework) introduces the notion of modularity, but still relies on single classloader. It provides:
@@ -30,9 +29,13 @@ You can approach them, but quite often price is unreasonably high, due to
 * module descriptors and additional build steps;
 * overwhelming machinery, long learning curve;
 * surprisingly Spring DM has really [inefficient way](http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html/bnd-app-ctx.html#bnd-app-ctx:app-creation:mandatory-deps) to handle dependencies. 
- 
 Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got most of the arguments.
 
+### [[Hello World]]
+
+### Maven
+
+ 
 * [[EssentialValidation]]
 
 Usage
