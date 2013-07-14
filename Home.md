@@ -1,6 +1,5 @@
-### Contents
 * [Motivation](https://github.com/griddynamics/banshun/wiki#whats-banshun) 
- * Banshun vs Spring's \<import\> 
+ * Banshun [vs Spring's \<import\>](https://github.com/griddynamics/banshun/wiki#isnt-springs-import-enough)
  * Banshun vs EJB, OSGi
  * [slides deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) 
 * User guide
