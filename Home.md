@@ -10,8 +10,15 @@ Sure, it is, but for single team only. The bigger the team or number of modules,
 * zero tolerance for module failure
 * overall, \<import \> is kind of \#include "..." in C
 
+### Aren't EJB, OSGi enough?
+You can approach them, but quite often price is unreasonably high, due to 
+* efforts for supporting multiple classloaders (and module hot redeploy), but most times single one is fair enough;
+* module descriptors and additional build steps;
+* overwhelming machinery, long learning curve;
+ 
+Just google (OSGI pain)[https://www.google.ru/search?q=OSGI+pain] and you've got most of the arguments.
+
 * [[EssentialValidation]]
-* [[Why not EJB or OSGI]]
 
 Usage
 * [[DeclaringBanshunDependency]]
