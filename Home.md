@@ -34,6 +34,19 @@ Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got
 ### [[Hello World]]
 
 ### Maven
+```xml
+<repository>
+    <id>banshun-repo</id>
+    <name>Banshun GridDynamics Repository</name>
+    <url>https://nexus.griddynamics.net/nexus/content/repositories/banshun-releases</url>
+</repository>
+
+<dependency>
+   <groupId>com.griddynamics.banshun</groupId>
+   <artifactId>banshun-core</artifactId>
+   <version>1.0.0-RC1</version>
+</dependency>
+```
 
  
 * [[EssentialValidation]]
