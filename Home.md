@@ -29,9 +29,10 @@ You can approach them, but quite often price is unreasonably high, due to
 * efforts for supporting multiple classloaders (and module hot redeploy), but most times single one is fair enough;
 * module descriptors and additional build steps;
 * overwhelming machinery, long learning curve;
-* surprisingly Spring DM has really [inefficient way](http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html/bnd-app-ctx.html#bnd-app-ctx:app-creation:mandatory-deps) to handle dependencies. 
-Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got most of the arguments.
+* surprisingly Spring DM resolves dependencies quite [inefficiently](http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html/bnd-app-ctx.html#bnd-app-ctx:app-creation:mandatory-deps)
 
+Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got most of the arguments.
+Ok. Stop kicking poodle. 
 ### [[Banshun Hello World]]...
 
 ### Maven
