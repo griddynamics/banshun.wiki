@@ -9,7 +9,7 @@
  * [[Root Bean Configuration]]
  * [[References Checks]]
  * [[Failure Tolerance Mode]]
-* [Contacts](#contacts)
+* [Contacts](wiki#contacts)
 
 ###  What's Banshun?
 Banshun is a framework based on [Spring](http://www.springsource.org/spring-framework) introduces the notion of modularity, but still relies on single classloader. It provides:
