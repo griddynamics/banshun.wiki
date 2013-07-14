@@ -31,7 +31,7 @@ You can approach them, but quite often price is unreasonably high, due to
 * surprisingly Spring DM has really [inefficient way](http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html/bnd-app-ctx.html#bnd-app-ctx:app-creation:mandatory-deps) to handle dependencies. 
 Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got most of the arguments.
 
-### [[Hello World]]
+### [[Hello World]]...
 
 ### Maven
 ```xml
@@ -40,18 +40,21 @@ Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got
     <name>Banshun GridDynamics Repository</name>
     <url>https://nexus.griddynamics.net/nexus/content/repositories/banshun-releases</url>
 </repository>
-
+...
 <dependency>
    <groupId>com.griddynamics.banshun</groupId>
    <artifactId>banshun-core</artifactId>
    <version>1.0.0-RC1</version>
 </dependency>
+
+<dependency>
+   <groupId>com.griddynamics.banshun</groupId>
+   <artifactId>banshun-web</artifactId>
+   <version>1.0.0-RC1</version>
+</dependency>
 ```
 
  
-* [[EssentialValidation]]
-
-Usage
-* [[DeclaringBanshunDependency]]
+* [[References Checks]]...
 * [[TypicalUsage]]
 * [[Additional Features]]
