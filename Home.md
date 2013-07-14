@@ -1,5 +1,5 @@
-### Quick Links
-* [motivation](https://github.com/griddynamics/banshun/wiki#whats-banshun) 
+### Motivation
+* [Motivation](https://github.com/griddynamics/banshun/wiki#whats-banshun) 
  * Banshun vs Spring \<import\> 
  * Banshun vs EJB, OSGi
  * [slides deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) 
@@ -7,8 +7,8 @@
  * Hello World
  * [[Maven]]
  * Spring MVC
- * ContextParentBean parameters
- * References Check
+ * Root Bean Configuration
+ * References Checks
  * Fail Tolerance Mode
 * Design
 
