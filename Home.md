@@ -1,10 +1,11 @@
-* [Motivation](https://github.com/griddynamics/banshun/wiki#whats-banshun) 
- * Banshun [vs Spring's \<import\>](https://github.com/griddynamics/banshun/wiki#isnt-springs-import-enough)
- * Banshun [vs EJB, OSGi](https://github.com/griddynamics/banshun/wiki#arent-ejb-osgi-enough)
- * [slides deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) 
+* [Motivation](wiki#whats-banshun) 
+ * Banshun [vs Spring's \<import\>](wiki#isnt-springs-import-enough)
+ * Banshun [vs EJB, OSGi](wiki#arent-ejb-osgi-enough)
+ * [Slide Deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) 
+ * [blog](http://blog.griddynamics.com//search/label/Spring)
 * User guide
  * [[Banshun Hello World]]
- * [Maven](https://github.com/griddynamics/banshun/wiki#maven)
+ * [Maven](wiki#maven)
  * [[Spring Web MVC support]] 
  * [[Root Bean Configuration]]
  * [[References Checks]]
