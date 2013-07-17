@@ -6,7 +6,8 @@
  * [[Banshun Hello World]]
  * [Maven](wiki#maven)
  * [[Configuration Reference]]
-  * [[Components Discovery]]
+  * [[Components Discovery]] aka build time customization
+  * [[Runtime Customization]]
   * [[References Verification]]
   * [[Failure Tolerance Mode]]
  * [[Spring Web MVC support]] 
