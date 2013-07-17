@@ -5,9 +5,9 @@
 * [User guide](wiki#banshun-hello-world)
  * [[Banshun Hello World]]
  * [Maven](wiki#maven)
- * [[Root Bean Configuration]]
+ * [[Configuration Reference]]
   * [[Components Discovery]]
-  * [[References Checks]]
+  * [[References Verification]]
   * [[Failure Tolerance Mode]]
  * [[Spring Web MVC support]] 
 * [Contacts](wiki#contacts)
