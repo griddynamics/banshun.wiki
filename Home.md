@@ -22,7 +22,7 @@ Sure, it is, but for single team only. The bigger the team or number of modules,
 * bean name clashes
 * spreading aspects and context settings across all module contexts
 * zero tolerance for module failure
-* overall, \<import \> is kind of \#include "..." in C
+overall, \<import \> is kind of \#include "..." in C
 
 ### Aren't EJB, OSGi enough?
 You can approach them, but quite often price is unreasonably high, due to 
@@ -32,7 +32,7 @@ You can approach them, but quite often price is unreasonably high, due to
 * surprisingly Spring DM resolves dependencies quite [inefficiently](http://static.springsource.org/osgi/docs/2.0.0.M1/reference/html/bnd-app-ctx.html#bnd-app-ctx:app-creation:mandatory-deps)
 
 Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got most of the arguments.
-Ok. Stop kicking poodle. 
+Ok. it's enough to kick poodle. 
 ### [[Banshun Hello World]]...
 
 ### Maven
