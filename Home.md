@@ -61,4 +61,4 @@ Ok. it's enough to kick poodle.
 ### [[TypicalUsage]]
 ### [[Additional Features]]
 ### Contacts
-banshun@googlegroups.com
+https://groups.google.com/forum/#!forum/banshun
