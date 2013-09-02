@@ -10,6 +10,7 @@
   * [[Runtime Customization]]
   * [[References Verification]]
   * [[Failure Tolerance Mode]]
+  * [[Modularity Patterns: Testability]]
  * [[Spring Web MVC support]] 
 * [Contacts](wiki#contacts)
 
