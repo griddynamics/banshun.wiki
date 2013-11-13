@@ -4,6 +4,7 @@
  * [Slide Deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) &  [Blog](http://blog.griddynamics.com//search/label/Spring)
 * [User guide](wiki#banshun-hello-world)
  * [[Banshun Hello World]]
+ * [Sample App](wiki#sample-app) - PetClinic!
  * [Maven](wiki#maven)
  * [[Configuration Reference]]
   * [[Components Discovery]] aka build time customization
@@ -36,6 +37,10 @@ You can approach them, but quite often price is unreasonably high, due to
 Just google [OSGI pain](https://www.google.ru/search?q=OSGI+pain) and you've got most of the arguments.
 Ok. it's enough to kick poodle. 
 ### [[Banshun Hello World]]...
+
+### Sample App
+
+I've moved Spring PetClinic to Banshun. Have a look at https://github.com/mkhludnev/banshun-petclinic
 
 ### Maven
 ```xml
