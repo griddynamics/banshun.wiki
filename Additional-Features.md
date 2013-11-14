@@ -11,7 +11,7 @@ Here is a list of some special features of banshun.
 ```
 Will load all contexts from classpath which end with "-context.xml"
 
-# Run only specified services
+# Run only Services
 ```xml
 <config ...>
     <bean id="root" class="com.griddynamics.banshun.StrictContextParentBean">        
