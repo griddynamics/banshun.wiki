@@ -7,12 +7,16 @@
  * [Sample App](wiki#sample-app) - PetClinic!
  * [Maven](wiki#maven)
  * [[Configuration Reference]]
-  * [[Components Discovery]] aka build time customization
   * [[Runtime Customization]]
   * [[References Verification]]
   * [[Failure Tolerance Mode]]
   * [[Modularity Patterns: Testability]]
  * [[Spring Web MVC support]] 
+* [[Additional Features]]
+ * [Components Discovery](Additional-Features#star-import) aka build time customization
+ * [Run Only Services](Additional-Features#run-only-services)  aka run time customization
+ * [Fault Tolerance Mode](Additional-Features#fault-tolerance-mode) aka skip-failed
+ * [Charting](Additional-Features#Charting)
 * [Contacts](wiki#contacts)
 
 ###  What's Banshun?
