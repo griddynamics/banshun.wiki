@@ -16,7 +16,7 @@
  * [Components Discovery](wiki/Additional-Features#star-import) aka build time customization
  * [Run Only Services](wiki/Additional-Features#run-only-services)  aka run time customization
  * [Fault Tolerance Mode](wiki/Additional-Features#fault-tolerance-mode) aka skip-failed
- * [Charting](wiki/Additional-Features#Charting)
+ * [Charting](wiki/Additional-Features#charting)
 * [Contacts](wiki#contacts)
 
 ###  What's Banshun?
