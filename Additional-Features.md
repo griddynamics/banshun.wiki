@@ -23,7 +23,7 @@ Will load all contexts from classpath which end with "-context.xml"
 ```
 Instantiates only those contexts which exports these particular beans and those which they are dependent from.
 
-# Fault tolerance mode (skip failed)
+# Fault tolerance mode
 ```xml
 <config ...>
     <bean id="root" class="com.griddynamics.banshun.StrictContextParentBean">        
