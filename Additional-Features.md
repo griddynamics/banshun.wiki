@@ -32,3 +32,8 @@ Instantiates only those contexts which exports these particular beans and those 
     </bean>
 </config>
 ```
+#Charting
+* configure [logger](https://github.com/mkhludnev/banshun-petclinic/blame/4b66c23c9741044f5b92bd6fe99b8f561e4f4469/src/main/resources/logback.xml#L32) be aware it can be changed due to #9 
+* obtain [digraph dump](https://github.com/mkhludnev/banshun-petclinic/blob/banshun/dependencies.txt)
+* run ```dot -Tpng dependencies.txt > dependencies.png``` www.graphviz.org
+* got the [pic](https://raw.github.com/mkhludnev/banshun-petclinic/banshun/dependencies.png)
