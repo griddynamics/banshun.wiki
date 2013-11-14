@@ -14,9 +14,9 @@
  * [[Spring Web MVC support]] 
 * [[Additional Features]]
  * [Components Discovery](wiki/Additional-Features#star-import) aka build time customization
- * [Run Only Services](Additional-Features#run-only-services)  aka run time customization
- * [Fault Tolerance Mode](Additional-Features#fault-tolerance-mode) aka skip-failed
- * [Charting](Additional-Features#Charting)
+ * [Run Only Services](wiki/Additional-Features#run-only-services)  aka run time customization
+ * [Fault Tolerance Mode](wiki/Additional-Features#fault-tolerance-mode) aka skip-failed
+ * [Charting](wiki/Additional-Features#Charting)
 * [Contacts](wiki#contacts)
 
 ###  What's Banshun?
