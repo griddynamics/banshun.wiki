@@ -1,7 +1,7 @@
 * [Motivation](wiki#whats-banshun) 
  * Banshun [vs Spring's \<import\>](wiki#isnt-springs-import-enough)
  * Banshun [vs EJB, OSGi](wiki#arent-ejb-osgi-enough)
- * [Slide Deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) & [Blog](http://blog.griddynamics.com//search/label/Spring); [video](https://video.yandex.ru/users/xpinjection/view/335/) in Russian only.
+ * [Slide Deck](https://docs.google.com/a/griddynamics.com/presentation/d/15_yZcqMW1qSMpDpihs5-emBnpCaYdIgZHd-Km3lDEh8/embed?start=false&amp;loop=false&amp;delayms=3000#slide=id.i0) & [Blog](http://blog.griddynamics.com//search/label/Spring); [conference video](https://video.yandex.ru/users/xpinjection/view/335/) in Russian, [Screencast](https://youtu.be/1t6-A2ZWTBc) in English.
 * [User guide](wiki#banshun-hello-world)
  * [[Banshun Hello World]]
  * [Sample App](wiki#sample-app) - PetClinic!
